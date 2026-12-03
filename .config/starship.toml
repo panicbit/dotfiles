@@ -110,3 +110,6 @@ style = "bold green"
 
 [time]
 disabled = false
+
+[status]
+disabled = false

@@ -11,9 +11,9 @@ export PATH=$PATH:~/bin
 
 . "$HOME/.cargo/env"
 
-export PATH="$PATH:~/.local/opt/flutter/bin"
-export PATH="$PATH:~/.local/opt/android-sdk/cmdline-tools/latest/bin"
-export PATH="$PATH:~/.local/bin"
+export PATH="$PATH:$HOME/.local/opt/flutter/bin"
+export PATH="$PATH:$HOME/.local/opt/android-sdk/cmdline-tools/latest/bin"
+export PATH="$PATH:$HOME/.local/bin"
 
 # if [ $(tty) = "/dev/tty1" ]; then
     # exec startx
